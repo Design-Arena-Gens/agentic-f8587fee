@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: 24 24 27; /* zinc-900 */
+  --background: 250 250 250;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  color: rgb(var(--foreground));
+  background: rgb(var(--background));
+}
+
+.container-page {
+  @apply mx-auto max-w-6xl px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+  @apply rounded-lg border border-zinc-200 bg-white shadow-sm;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium transition-colors disabled:opacity-50 disabled:pointer-events-none;
+}
+.btn-primary {
+  @apply btn bg-primary-600 text-white hover:bg-primary-700;
+}
+.btn-secondary {
+  @apply btn bg-zinc-100 text-zinc-900 hover:bg-zinc-200;
+}
+.input {
+  @apply w-full rounded-md border border-zinc-300 bg-white px-3 py-2 text-sm outline-none ring-primary-500 focus:ring-2;
+}
+.label {
+  @apply mb-1 block text-sm font-medium text-zinc-700;
+}
+.table {
+  @apply w-full text-left text-sm;
+}
+.table th {
+  @apply border-b border-zinc-200 px-3 py-2 font-medium text-zinc-700;
+}
+.table td {
+  @apply border-b border-zinc-100 px-3 py-2;
+}
